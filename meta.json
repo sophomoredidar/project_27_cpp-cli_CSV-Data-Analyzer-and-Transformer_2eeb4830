@@ -1,0 +1,132 @@
+{
+    "project_type": "CSV Data Analyzer and Transformer",
+    "architecture": {
+        "name": "cpp-cli",
+        "stack": "Modern C++ console application, modular functions"
+    },
+    "model": "kwangsuklee/Qwen3.5-9B.Q4_K_M-Claude-4.6-Opus-Reasoning-Distilled-v2",
+    "temperature": 0.3,
+    "timestamp": "2026-08-01T16:04:10.332336Z",
+    "file_plan": [
+        {
+            "filename": "CMakeLists.txt",
+            "purpose": "Build configuration for C++ project"
+        },
+        {
+            "filename": "main.cpp",
+            "purpose": "Application entry point with CLI argument parsing"
+        },
+        {
+            "filename": "src/csv_parser.h",
+            "purpose": "CSV file reading interface declarations"
+        },
+        {
+            "filename": "src/csv_parser.cpp",
+            "purpose": "Implementation of CSV parsing and data extraction"
+        },
+        {
+            "filename": "src/transformer.h",
+            "purpose": "Data transformation operations interface"
+        },
+        {
+            "filename": "src/transformer.cpp",
+            "purpose": "Column renaming, filtering, aggregation logic"
+        },
+        {
+            "filename": "src/analyzer.h",
+            "purpose": "Statistical analysis functions declarations"
+        },
+        {
+            "filename": "src/analyzer.cpp",
+            "purpose": "Mean, median, std dev calculations and reporting"
+        },
+        {
+            "filename": "src/database.h",
+            "purpose": "SQLite wrapper interface for persistent storage"
+        },
+        {
+            "filename": "src/database.cpp",
+            "purpose": "In-memory SQLite operations implementation"
+        },
+        {
+            "filename": "include/common_types.hpp",
+            "purpose": "Shared data structures like Record struct"
+        },
+        {
+            "filename": "tests/test_csv_parser.cpp",
+            "purpose": "Unit tests for CSV parsing functionality"
+        },
+        {
+            "filename": "tests/test_transformer.cpp",
+            "purpose": "Unit tests for transformation operations"
+        }
+    ],
+    "files": {
+        "CMakeLists.txt": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: CMakeLists.txt\nPurpose: Build configuration for C++ project\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "main.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: main.cpp\nPurpose: Application entry point with CLI argument parsing\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/csv_parser.h": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/csv_parser.h\nPurpose: CSV file reading interface declarations\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/csv_parser.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/csv_parser.cpp\nPurpose: Implementation of CSV parsing and data extraction\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/transformer.h": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/transformer.h\nPurpose: Data transformation operations interface\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/transformer.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/transformer.cpp\nPurpose: Column renaming, filtering, aggregation logic\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/analyzer.h": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/analyzer.h\nPurpose: Statistical analysis functions declarations\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/analyzer.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/analyzer.cpp\nPurpose: Mean, median, std dev calculations and reporting\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/database.h": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/database.h\nPurpose: SQLite wrapper interface for persistent storage\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "src/database.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: src/database.cpp\nPurpose: In-memory SQLite operations implementation\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "include/common_types.hpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: include/common_types.hpp\nPurpose: Shared data structures like Record struct\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "tests/test_csv_parser.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: tests/test_csv_parser.cpp\nPurpose: Unit tests for CSV parsing functionality\n\nOutput ONLY the raw file content. Start with the first line of code."
+        },
+        "tests/test_transformer.cpp": {
+            "status": "passed",
+            "retries": 0,
+            "prompt": "Project: CSV Data Analyzer and Transformer\nArchitecture: cpp-cli (Modern C++ console application, modular functions)\nOverall File Plan:\n- CMakeLists.txt: Build configuration for C++ project\n- main.cpp: Application entry point with CLI argument parsing\n- src/csv_parser.h: CSV file reading interface declarations\n- src/csv_parser.cpp: Implementation of CSV parsing and data extraction\n- src/transformer.h: Data transformation operations interface\n- src/transformer.cpp: Column renaming, filtering, aggregation logic\n- src/analyzer.h: Statistical analysis functions declarations\n- src/analyzer.cpp: Mean, median, std dev calculations and reporting\n- src/database.h: SQLite wrapper interface for persistent storage\n- src/database.cpp: In-memory SQLite operations implementation\n- include/common_types.hpp: Shared data structures like Record struct\n- tests/test_csv_parser.cpp: Unit tests for CSV parsing functionality\n- tests/test_transformer.cpp: Unit tests for transformation operations\n\nGenerate the complete content for: tests/test_transformer.cpp\nPurpose: Unit tests for transformation operations\n\nOutput ONLY the raw file content. Start with the first line of code."
+        }
+    },
+    "status": "success"
+}
